@@ -36,4 +36,4 @@ Une espace insécable côté intérieur, une espace côté extérieur sauf si `�
 
 Le signe correct pour les incises en français.
 
-Une espace insécable à l'intérieur de l'incise, une espace à l'extèrieur.
+Une espace insécable à l'intérieur de l'incise, une espace à l'extérieur.
