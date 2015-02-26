@@ -1,6 +1,6 @@
 ## Bienvenue dans le wiki de DiscoverMeteor_fr !
 
-Vous trouverez ici toute sorte d'informations concernant le projet de traduction de DiscoverMeteor.
+Vous trouverez ici toute sorte d'information concernant le projet de traduction de DiscoverMeteor.
 
 ### Conventions de traduction pour le lexique spécialisé :
 * Sidebar : aparté
