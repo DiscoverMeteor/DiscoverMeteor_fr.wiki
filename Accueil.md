@@ -24,7 +24,7 @@ Une seule espace, après le signe.
 * le point d'interrogation `?`
 
 Une espace insécable (via `maj + espace` en bépo) avant le signe, une espace après.
-#### Autres
+#### Autres :
 * Parenthèses `(` et `)` 
 * Guillemet droit `'`
 
