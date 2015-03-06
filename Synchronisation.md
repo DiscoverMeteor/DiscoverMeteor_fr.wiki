@@ -15,7 +15,7 @@ L'objectif de cette page est de noter pour chaque article la date à laquelle il
 * 07s : 27/02/15
 * 08 : 02/03/15
 * 08s : 02/03/15
-* 09 : ?
+* 09 : 06/03/15
 * 09s : 03/03/15
 * 10 : 04/03/15
 * 10s : 05/03/15
